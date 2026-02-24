@@ -1,0 +1,5 @@
+a=input()
+b=int(input())
+print("My name is %s and my age is %d"%(a,b))
+print("My name is {} and my age is {}".format(a,b))
+print(f"My name is {a} and my age is {b}")
